@@ -72,8 +72,8 @@ This project provides a **behavioral Verilog implementation** of the DSP48A1 sli
 ![Block Diagram](docs/Slice_Primitive.png)
 
 
-```markdown
-![DSP48A1 Block Diagram](docs/DSP48A1_Slice.png)
+
+![Block Diagram](docs/DSP48A1_Slice.png)
 
 ---
 ## How It Works
